@@ -128,3 +128,5 @@ HYPERDRIVE card ids:
 - `site/` the website: `index.html`, `app.js`, `styles.css`, `data/albums.js` (albums and cards)
 - `netlify/functions/masterlist.mjs` online saving and the password check
 - `netlify.toml`, `package.json` tell Netlify how to run it
+
+
