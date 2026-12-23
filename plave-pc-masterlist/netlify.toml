@@ -1,0 +1,8 @@
+# The website lives in "site". Online saving lives in "netlify/functions".
+# No build command is needed; Netlify installs package.json and deploys both.
+[build]
+  publish = "site"
+  functions = "netlify/functions"
+
+[functions]
+  node_bundler = "esbuild"

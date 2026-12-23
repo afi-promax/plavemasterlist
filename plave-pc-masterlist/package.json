@@ -1,0 +1,10 @@
+{
+  "name": "plave-pc-masterlist",
+  "version": "2.0.0",
+  "private": true,
+  "description": "PLAVE photocard masterlist with online saving",
+  "type": "module",
+  "dependencies": {
+    "@netlify/blobs": "^11.1.15"
+  }
+}
